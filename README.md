@@ -1,1 +1,0 @@
-# kyoushin-kensetsu
